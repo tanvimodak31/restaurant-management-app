@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Can manage reservations and update table statuses</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>xGujU4O/FxOaML3yNZMKmDhz7l/b+cSD/9fWgY5MET4=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_647691_restaur_0.staff</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>staff</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-08 12:24:38</sys_created_on>
+        <sys_id>8c5ca67183523210e7a2c1e6feaad3cf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_647691_restaur_0.staff</sys_name>
+        <sys_package display_value="Restaurant Pro" source="x_647691_restaur_0">845ca67183523210e7a2c1e6feaad3bb</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Restaurant Pro">845ca67183523210e7a2c1e6feaad3bb</sys_scope>
+        <sys_update_name>sys_user_role_8c5ca67183523210e7a2c1e6feaad3cf</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-08 12:24:38</sys_updated_on>
+    </sys_user_role>
+</record_update>
