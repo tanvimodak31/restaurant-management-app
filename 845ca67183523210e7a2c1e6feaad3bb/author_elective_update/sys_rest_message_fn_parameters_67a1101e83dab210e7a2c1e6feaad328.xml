@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_fn_parameters">
+    <sys_rest_message_fn_parameters action="DELETE">
+        <name>message_body</name>
+        <rest_message_function display_value="Send SMS">002f8c5a83dab210e7a2c1e6feaad342</rest_message_function>
+        <sys_class_name>sys_rest_message_fn_parameters</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 14:26:16</sys_created_on>
+        <sys_id>67a1101e83dab210e7a2c1e6feaad328</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>message_body</sys_name>
+        <sys_package display_value="Restaurant Pro" source="x_647691_restaur_0">845ca67183523210e7a2c1e6feaad3bb</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Restaurant Pro">845ca67183523210e7a2c1e6feaad3bb</sys_scope>
+        <sys_update_name>sys_rest_message_fn_parameters_67a1101e83dab210e7a2c1e6feaad328</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 14:26:16</sys_updated_on>
+        <type>string</type>
+        <value>Test message</value>
+    </sys_rest_message_fn_parameters>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Restaurant Pro">845ca67183523210e7a2c1e6feaad3bb</application>
+        <file_path/>
+        <instance_id>412aba3393202290401cddd548373c81</instance_id>
+        <instance_name>dev315145</instance_name>
+        <name>sys_rest_message_fn_parameters_67a1101e83dab210e7a2c1e6feaad328</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_fn_parameters"><sys_rest_message_fn_parameters action="INSERT_OR_UPDATE"><name>message_body</name><rest_message_function display_value="Send SMS">002f8c5a83dab210e7a2c1e6feaad342</rest_message_function><sys_class_name>sys_rest_message_fn_parameters</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-01-09 14:26:16</sys_created_on><sys_id>67a1101e83dab210e7a2c1e6feaad328</sys_id><sys_mod_count>0</sys_mod_count><sys_name>message_body</sys_name><sys_package display_value="Restaurant Pro" source="x_647691_restaur_0">845ca67183523210e7a2c1e6feaad3bb</sys_package><sys_policy/><sys_scope display_value="Restaurant Pro">845ca67183523210e7a2c1e6feaad3bb</sys_scope><sys_update_name>sys_rest_message_fn_parameters_67a1101e83dab210e7a2c1e6feaad328</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-01-09 14:26:16</sys_updated_on><type>string</type><value>Test message</value></sys_rest_message_fn_parameters></record_update>]]></payload>
+        <payload_hash>928462</payload_hash>
+        <record_name>message_body</record_name>
+        <reverted_from/>
+        <source>845ca67183523210e7a2c1e6feaad3c4</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 14:26:16</sys_created_on>
+        <sys_id>e3b1d89e83dab210e7a2c1e6feaad3d7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ba326a0970000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 14:26:16</sys_updated_on>
+        <type>Variable Substitutions</type>
+        <update_guid>afb1189edadab2101ed84b47b76b5362</update_guid>
+        <update_guid_history>afb1189edadab2101ed84b47b76b5362:928462</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 14:29:37</sys_created_on>
+        <sys_db_object display_value="" name="sys_rest_message_fn_parameters">sys_rest_message_fn_parameters</sys_db_object>
+        <sys_id>67a403f1c2b94830af81f6f5d2b2b284</sys_id>
+        <sys_metadata>67a1101e83dab210e7a2c1e6feaad328</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>message_body</sys_name>
+        <sys_package display_value="Restaurant Pro" source="x_647691_restaur_0">845ca67183523210e7a2c1e6feaad3bb</sys_package>
+        <sys_parent display_value="Send SMS">002f8c5a83dab210e7a2c1e6feaad342</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Restaurant Pro">845ca67183523210e7a2c1e6feaad3bb</sys_scope>
+        <sys_scope_delete display_value="">1f5a89e83f6048a8a0ff5faa08adff99</sys_scope_delete>
+        <sys_update_name>sys_rest_message_fn_parameters_67a1101e83dab210e7a2c1e6feaad328</sys_update_name>
+        <sys_update_version display_value="sys_rest_message_fn_parameters_67a1101e83dab210e7a2c1e6feaad328">e3b1d89e83dab210e7a2c1e6feaad3d7</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 14:29:37</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

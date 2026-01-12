@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_module">
+    <sys_ui_module action="DELETE">
+        <active>true</active>
+        <application/>
+        <filter/>
+        <name>Restaurant</name>
+        <order/>
+        <path/>
+        <path_relative_to_root>false</path_relative_to_root>
+        <roles/>
+        <sys_class_name>sys_ui_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 07:32:27</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>39c2768e83de7210e7a2c1e6feaad35b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Restaurant</sys_name>
+        <sys_package display_value="Restaurant Pro" source="x_647691_restaur_0">845ca67183523210e7a2c1e6feaad3bb</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Restaurant Pro">845ca67183523210e7a2c1e6feaad3bb</sys_scope>
+        <sys_update_name>sys_ui_module_39c2768e83de7210e7a2c1e6feaad35b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 07:32:27</sys_updated_on>
+        <table/>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+    </sys_ui_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Restaurant Pro">845ca67183523210e7a2c1e6feaad3bb</application>
+        <file_path/>
+        <instance_id>412aba3393202290401cddd548373c81</instance_id>
+        <instance_name>dev315145</instance_name>
+        <name>sys_ui_module_39c2768e83de7210e7a2c1e6feaad35b</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_module"><sys_ui_module action="INSERT_OR_UPDATE"><active>true</active><application/><filter/><name>Restaurant</name><order/><path/><path_relative_to_root>false</path_relative_to_root><roles/><sys_class_name>sys_ui_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-01-09 07:32:27</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>39c2768e83de7210e7a2c1e6feaad35b</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Restaurant</sys_name><sys_package display_value="Restaurant Pro" source="x_647691_restaur_0">845ca67183523210e7a2c1e6feaad3bb</sys_package><sys_policy/><sys_scope display_value="Restaurant Pro">845ca67183523210e7a2c1e6feaad3bb</sys_scope><sys_update_name>sys_ui_module_39c2768e83de7210e7a2c1e6feaad35b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-01-09 07:32:27</sys_updated_on><table/><uncancelable>false</uncancelable><view_name/></sys_ui_module></record_update>]]></payload>
+        <payload_hash>891634682</payload_hash>
+        <record_name>Restaurant</record_name>
+        <reverted_from/>
+        <source>845ca67183523210e7a2c1e6feaad3c4</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 07:32:27</sys_created_on>
+        <sys_id>7d033e8e83de7210e7a2c1e6feaad39f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ba1abc4510000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 07:32:27</sys_updated_on>
+        <type>Module</type>
+        <update_guid>79033e8ed9de7210dad09ac6c4ff429e</update_guid>
+        <update_guid_history>79033e8ed9de7210dad09ac6c4ff429e:891634682</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 07:32:57</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_module">sys_ui_module</sys_db_object>
+        <sys_id>976f410c910146a2a8056e66a7bdddc1</sys_id>
+        <sys_metadata>39c2768e83de7210e7a2c1e6feaad35b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Restaurant</sys_name>
+        <sys_package display_value="Restaurant Pro" source="x_647691_restaur_0">845ca67183523210e7a2c1e6feaad3bb</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Restaurant Pro">845ca67183523210e7a2c1e6feaad3bb</sys_scope>
+        <sys_scope_delete display_value="">1f5a89e83f6048a8a0ff5faa08adff99</sys_scope_delete>
+        <sys_update_name>sys_ui_module_39c2768e83de7210e7a2c1e6feaad35b</sys_update_name>
+        <sys_update_version display_value="sys_ui_module_39c2768e83de7210e7a2c1e6feaad35b">7d033e8e83de7210e7a2c1e6feaad39f</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 07:32:57</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

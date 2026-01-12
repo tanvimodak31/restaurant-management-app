@@ -6,7 +6,6 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-01-08 12:35:03</sys_created_on>
-            <sys_id>74be26b583523210e7a2c1e6feaad3ab</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>status</sys_name>
             <sys_package display_value="Restaurant Pro" source="x_647691_restaur_0">845ca67183523210e7a2c1e6feaad3bb</sys_package>
@@ -30,7 +29,6 @@
             <sys_created_on>2026-01-08 12:35:03</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>f8be26b583523210e7a2c1e6feaad3aa</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-01-08 12:35:03</sys_updated_on>
@@ -50,7 +48,6 @@
             <sys_created_on>2026-01-08 12:35:03</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>3cbe26b583523210e7a2c1e6feaad3ad</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-01-08 12:35:03</sys_updated_on>
@@ -70,7 +67,6 @@
             <sys_created_on>2026-01-08 12:35:03</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>b0be26b583523210e7a2c1e6feaad3af</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-01-08 12:35:03</sys_updated_on>
