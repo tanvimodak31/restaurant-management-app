@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message">
+    <sys_rest_message action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <authentication_type>basic</authentication_type>
+        <basic_auth_password/>
+        <basic_auth_profile display_value="Twilio Config">579bb95787021300b18a046787cb0be7</basic_auth_profile>
+        <basic_auth_user/>
+        <description/>
+        <name>Twilio SMS Service</name>
+        <oauth2_profile/>
+        <protocol_name/>
+        <rest_endpoint>https://api.twilio.com/2010-04-01/Accounts/AC8471f924c17a73f4040ec1fbaeb508ee/Messages.json</rest_endpoint>
+        <sys_class_name>sys_rest_message</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 14:12:28</sys_created_on>
+        <sys_id>92dd80d683dab210e7a2c1e6feaad363</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Twilio SMS Service</sys_name>
+        <sys_package display_value="Restaurant Pro" source="x_647691_restaur_0">845ca67183523210e7a2c1e6feaad3bb</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Restaurant Pro">845ca67183523210e7a2c1e6feaad3bb</sys_scope>
+        <sys_update_name>sys_rest_message_92dd80d683dab210e7a2c1e6feaad363</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 14:14:37</sys_updated_on>
+        <use_basic_auth>false</use_basic_auth>
+        <use_mutual_auth>false</use_mutual_auth>
+    </sys_rest_message>
+</record_update>

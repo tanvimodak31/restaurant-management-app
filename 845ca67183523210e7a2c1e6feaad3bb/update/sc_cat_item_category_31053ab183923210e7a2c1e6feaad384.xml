@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
+    <sc_cat_item_category action="INSERT_OR_UPDATE">
+        <sc_cat_item display_value=" Book Reservations">a4a4ba7183923210e7a2c1e6feaad320</sc_cat_item>
+        <sc_category display_value="Services">109f0438c6112276003ae8ac13e7009d</sc_category>
+        <sys_class_name>sc_cat_item_category</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-08 13:02:43</sys_created_on>
+        <sys_id>31053ab183923210e7a2c1e6feaad384</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Services. Book Reservations</sys_name>
+        <sys_package display_value="Restaurant Pro" source="x_647691_restaur_0">845ca67183523210e7a2c1e6feaad3bb</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Restaurant Pro">845ca67183523210e7a2c1e6feaad3bb</sys_scope>
+        <sys_update_name>sc_cat_item_category_31053ab183923210e7a2c1e6feaad384</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-08 13:02:43</sys_updated_on>
+    </sc_cat_item_category>
+</record_update>

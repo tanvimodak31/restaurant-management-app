@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="d3223e3d83523210e7a2c1e6feaad331" label="Reservations" max_length="40" name="x_647691_restaur_0_reservations" type="collection">
+        <element label="Guest Phone Number" max_length="40" name="guest_phone_number" type="phone_number_e164"/>
+        <element label="VIP Status" max_length="40" name="vip" type="boolean"/>
+        <element label="Dietary alerts" max_length="40" name="dietary_alerts" type="string"/>
+        <element label="Guest Name" max_length="40" name="guest_name" type="string"/>
+        <element label="Table Assigned" max_length="32" name="table_assigned" reference="x_647691_restaur_0_restaurant_tables" type="reference"/>
+        <element label="Party Size" max_length="40" name="party_size" type="integer"/>
+        <element label="Reservation Time" max_length="40" name="reservation_time" type="glide_date_time"/>
+        <index name="index">
+            <element name="table_assigned"/>
+        </index>
+    </element>
+</database>

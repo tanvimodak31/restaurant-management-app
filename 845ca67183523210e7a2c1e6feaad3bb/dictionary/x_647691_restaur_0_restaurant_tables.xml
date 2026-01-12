@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="7d5da6f183523210e7a2c1e6feaad3f4" label="Restaurant tables" max_length="40" name="x_647691_restaur_0_restaurant_tables" type="collection">
+        <element label="Location" max_length="32" name="location" reference="cmn_location" type="reference"/>
+        <element label="Table Number" max_length="40" name="table_number" type="string"/>
+        <element label="Capacity" max_length="40" name="capacity" type="integer"/>
+        <element choice="3" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Occupied" sequence="1" value="occupied"/>
+                <element inactive_on_update="false" label="Reserved" sequence="2" value="reserved"/>
+                <element inactive_on_update="false" label="Available" sequence="0" value="available"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="location"/>
+        </index>
+    </element>
+</database>

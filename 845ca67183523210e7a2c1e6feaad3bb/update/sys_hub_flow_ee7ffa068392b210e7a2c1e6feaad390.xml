@@ -1,0 +1,995 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,timeFromCreateToActivate=27506000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>27800</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>9a41b6c2ff12101088e94ee9453bf1a4</copied_from>
+        <copied_from_name>FlowTemplate_Empty</copied_from_name>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority/>
+        <generation_source/>
+        <internal_name>restaurant_twilio_integration</internal_name>
+        <label_cache>[{"name":"Updated_1.table_name","label":"Trigger - Record Updated➛Reservations Table","reference":"x_647691_restaur_0_reservations","reference_display":"Reservations","type":"table_name","base_type":"table_name","usedInstances":{},"attributes":{"test_input_hidden":"true"}},{"name":"Updated_1.current.table_assigned.table_number","label":"Trigger - Record Updated➛Reservations Record➛Table Assigned➛Table Number","reference":"","reference_display":"Table Number","type":"string","base_type":"string","parent_table_name":"x_647691_restaur_0_restaurant_tables","column_name":"table_number","usedInstances":{"81767859-c3df-4668-a497-943c4fac1fb8":["conditions"]}},{"name":"Updated_1.current.table_assigned","label":"Trigger - Record Updated➛Reservations Record➛Table Assigned","reference":"x_647691_restaur_0_restaurant_tables","reference_display":"Restaurant tables","type":"reference","base_type":"reference","parent_table_name":"x_647691_restaur_0_reservations","column_name":"table_assigned","usedInstances":{}},{"name":"Updated_1.current.guest_phone_number","label":"Trigger - Record Updated➛Reservations Record➛Guest Phone Number","reference":"","reference_display":"Guest Phone Number","type":"phone_number_e164","base_type":"phone_number_e164","parent_table_name":"x_647691_restaur_0_reservations","column_name":"guest_phone_number","usedInstances":{"35f0fa88-b81d-4ae2-90b5-04cb27b245c2":["recipients"],"03b8d3da-000a-4c74-aa61-903da1b6b38a":["phone_number"]}},{"name":"Updated_1.current.guest_name","label":"Trigger - Record Updated➛Reservations Record➛Guest Name","reference":"","reference_display":"Guest Name","type":"string","base_type":"string","parent_table_name":"x_647691_restaur_0_reservations","column_name":"guest_name","usedInstances":{"35f0fa88-b81d-4ae2-90b5-04cb27b245c2":["message"],"03b8d3da-000a-4c74-aa61-903da1b6b38a":["message"]}},{"name":"81767859-c3df-4668-a497-943c4fac1fb8.Record.table_number","label":"1 - Look Up Record➛Restaurant tables Record➛Table Number","reference":"","reference_display":"Table Number","type":"string","base_type":"string","parent_table_name":"x_647691_restaur_0_restaurant_tables","column_name":"table_number","usedInstances":{"35f0fa88-b81d-4ae2-90b5-04cb27b245c2":["message"]}}]</label_cache>
+        <master_snapshot>4e13c7ca8392b210e7a2c1e6feaad3b3</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Send Table Ready SMS</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>12130bca8392b210e7a2c1e6feaad318</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 08:26:50</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ee7ffa068392b210e7a2c1e6feaad390</sys_id>
+        <sys_mod_count>12</sys_mod_count>
+        <sys_name>Send Table Ready SMS</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Restaurant Pro" source="x_647691_restaur_0">845ca67183523210e7a2c1e6feaad3bb</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Restaurant Pro">845ca67183523210e7a2c1e6feaad3bb</sys_scope>
+        <sys_update_name>sys_hub_flow_ee7ffa068392b210e7a2c1e6feaad390</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 16:05:18</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=ee7ffa068392b210e7a2c1e6feaad390"/>
+    <sys_variable_value action="delete_multiple" query="document_key=ee7ffa068392b210e7a2c1e6feaad390"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_647691_restaur_0_reservations">table_assignedISNOTEMPTY<item endquery="false" field="table_assigned" goto="false" newquery="false" operator="ISNOTEMPTY" or="false" value=""/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>false</on_insert>
+        <on_update>true</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 08:42:40</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>12130bca8392b210e7a2c1e6feaad318</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Restaurant Pro">845ca67183523210e7a2c1e6feaad3bb</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 08:42:40</sys_updated_on>
+        <table>x_647691_restaur_0_reservations</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>ee7ffa068392b210e7a2c1e6feaad390</identifier>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 16:05:18</sys_created_on>
+        <sys_id>1268ec1683deb210e7a2c1e6feaad3b0</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 16:05:18</sys_updated_on>
+        <trigger display_value="">12130bca8392b210e7a2c1e6feaad318</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=ee7ffa068392b210e7a2c1e6feaad390^sys_idNOT IN1268ec1683deb210e7a2c1e6feaad3b0"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=ee7ffa068392b210e7a2c1e6feaad390"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=ee7ffa068392b210e7a2c1e6feaad390^sys_idNOT IN267ffa068392b210e7a2c1e6feaad392"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>ee7ffa068392b210e7a2c1e6feaad390</id>
+        <name>Restaurant Twilio Integration</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 08:26:50</sys_created_on>
+        <sys_id>267ffa068392b210e7a2c1e6feaad392</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 08:26:50</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=267ffa068392b210e7a2c1e6feaad392"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=ee7ffa068392b210e7a2c1e6feaad390^sys_idNOT INad13c7ca8392b210e7a2c1e6feaad319,f513c7ca8392b210e7a2c1e6feaad326,f913c7ca8392b210e7a2c1e6feaad320"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Send Table Ready SMS">ee7ffa068392b210e7a2c1e6feaad390</model>
+        <model_id>ee7ffa068392b210e7a2c1e6feaad390</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_ee7ffa068392b210e7a2c1e6feaad390</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 08:42:37</sys_created_on>
+        <sys_id>ad13c7ca8392b210e7a2c1e6feaad319</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Restaurant Pro">845ca67183523210e7a2c1e6feaad3bb</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 08:42:37</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=ad13c7ca8392b210e7a2c1e6feaad319"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Send Table Ready SMS">ee7ffa068392b210e7a2c1e6feaad390</model>
+        <model_id>ee7ffa068392b210e7a2c1e6feaad390</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_ee7ffa068392b210e7a2c1e6feaad390</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 08:42:38</sys_created_on>
+        <sys_id>f513c7ca8392b210e7a2c1e6feaad326</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Restaurant Pro">845ca67183523210e7a2c1e6feaad3bb</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 08:42:38</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=f513c7ca8392b210e7a2c1e6feaad326"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="Send Table Ready SMS">ee7ffa068392b210e7a2c1e6feaad390</model>
+        <model_id>ee7ffa068392b210e7a2c1e6feaad390</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_ee7ffa068392b210e7a2c1e6feaad390</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 08:42:37</sys_created_on>
+        <sys_id>f913c7ca8392b210e7a2c1e6feaad320</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Restaurant Pro">845ca67183523210e7a2c1e6feaad3bb</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 08:42:37</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=f913c7ca8392b210e7a2c1e6feaad320"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=ee7ffa068392b210e7a2c1e6feaad390"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ee7ffa068392b210e7a2c1e6feaad390"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=ee7ffa068392b210e7a2c1e6feaad390^sys_idNOT INb113c7ca8392b210e7a2c1e6feaad346"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Send Table Ready SMS">ee7ffa068392b210e7a2c1e6feaad390</flow>
+        <generation_source/>
+        <name>Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 08:42:38</sys_created_on>
+        <sys_id>b113c7ca8392b210e7a2c1e6feaad346</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 14:41:11</sys_updated_on>
+        <trigger_definition display_value="Updated">bb695e60c31322002841b63b12d3aea5</trigger_definition>
+        <trigger_inputs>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</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=ee7ffa068392b210e7a2c1e6feaad390^sys_idNOT IN3913c7ca8392b210e7a2c1e6feaad349,3b582c1683deb210e7a2c1e6feaad3ce"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
+        <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Send Table Ready SMS">ee7ffa068392b210e7a2c1e6feaad390</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 08:42:38</sys_created_on>
+        <sys_id>3913c7ca8392b210e7a2c1e6feaad349</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Restaurant Pro">845ca67183523210e7a2c1e6feaad3bb</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 16:10:09</sys_updated_on>
+        <ui_id>81767859-c3df-4668-a497-943c4fac1fb8</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VY227bOBD9FUHPjlfyTXbeFgkMFOg2QJP2pVsQlEjFxNKUSlK5Gf73HYqULNiKbaEKkKBv5nBInpk5Z0j5x8ZnxL/0ySJYpIvFdB4FwXgcBLPZOMFhHI9nSRzEeOIPfIHXFDw1jjmF4QPmhRk/odkkmi1CJKnSuJAoqH5hoVHprcCdMJVz/Pzdrfpau3i1S7JinEgq/MsfPwd+jiUcqKn0Lzd7U+ci5jimHFzvHOS9CPRzXg9ROWdtn5vLvC92IpPEQAkGPn3SVBAKGFLMFR34aywI1pl8ri2SYnIj+M6wYkLDjr5xflLsBc6dB8YvpRBVQu1cPUQuW9acXmONb7UsEl1I55qsMpZA1sp8EJriguurps063OSaZcIusWHb1Rkv1uKLTYdfb1AVByyFAhA0N4Ea5C6M9HaVPX6tUC6ZKHPiJnmWYF6PsNaSxYU2eDY+5XQNG6E1znMm7lEuswdWLgYs6+E9h8Ew5dkjHKrYvRjixAAfQl7xcAn269L8HUtmovgHtoHFAIhxYIhlGVJZIctUPqCEF6qcAIYpu5e/HfjqWV1xrNQuckg5+lUY3DYPLmJkk2aWJJLl+m/Y4oG64LaDSjTToxRc7CiXZIIwg0I1lOOIV6xjKv8tYAuy2XzLIWRKUDhMCglZ1kPrBaAhfkqGzUXb7aGw+tm0oxRP56GS4lUzEW3JcaI8sH1u28CJMuxNlJMg+EiyhMPfnyq768ym4ITYQnKUZGTHJ5VJjWwuG2o7lEpnnp8BoeL5jWGmFz+/hsrRPGWUk7a7Z2km9u6e0Z9597xLkgMggmz1mOBMlK0XgL4V+6dHqReHezwr6bXjfmnDKjnUAPZ05r10VsIZcCol3MLZ3p3F0wKx6vclZfZ7fWV0Ahj3JoDxqB8BbOow60S25Lx6O5pqVv4vxh/v+wMFGwvCbZvAOp0Zdj1ztD0U8LiTgptkszPXr3Cu50fmK4ocvGULWMFSdx6y+kWPjNxTvTu98iKZfsT8v7Z5xzhUFaoM7w0erOHRb6a48WBlKVpD5VgO70JJEyCHQlhSlGaFIMi9qHdEMpVMmVTaObd98IF+hJeBMD29ol7p7dXeHS/i03FUqfyUelUg7jTlQSBeGYhXB9It7C5Na9Lj47TvprXEjJfVgI+lvFFOKmUmX2lcJwp5hBFndrUzQYW9gvr9ttcmgdb2dwLrh/jy7r81JRTHkxGeReMwDIIwIFEwj6JwPovTGY4m6U6jCCmRQDeFnVOgCmyPKmpUdQ4O+49tqV0bzRmoKgpeZ8J8b48i7RlYUF+vgnUauGsocZZxisVeR7mDe+KvpcPv+Dp9d13lQ/wPVbC7/UxbU2uu3+rdULBvgv0q6CdDsTkNRvOQJBfzKIwuJimZXSwInl7gRTyNxoQmk7TPp8DP/wE93oEA8hUAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=3913c7ca8392b210e7a2c1e6feaad349"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Twilio SMS">1f47689283deb210e7a2c1e6feaad384</action_type>
+        <action_type_parent display_value="Send Twilio SMS">6cf5d896831eb210e7a2c1e6feaad3d1</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>1f47689283deb210e7a2c1e6feaad384</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Send Table Ready SMS">ee7ffa068392b210e7a2c1e6feaad390</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 16:05:08</sys_created_on>
+        <sys_id>3b582c1683deb210e7a2c1e6feaad3ce</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Restaurant Pro">845ca67183523210e7a2c1e6feaad3bb</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 16:10:09</sys_updated_on>
+        <ui_id>03b8d3da-000a-4c74-aa61-903da1b6b38a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTU/bQBD9K66vja34K95wq0CoSAWqUrggZI13x8lK6w+8ayCN8t87GzsJAoqIRC+I476dmX3zZp72eulK4R64SRGnEzYNWSQwD4MxphDyACcFAoiIgTtyKyiRIpt5XWFWdWWOLaF3oDoLL5eXjQCDIgt83rUtVsafdahN9jhhtaIUIXWjYHG1fyafSyUowD24vhm5DbREyRCNg+WTq7f2pCBHRaE/7UvO2aapl1s1i8ai2rSymg3nH0OBiw1Yt8ISCkYuPhisBBKTApTGkVtCRX3W7WKLtAjivFI7YC4rQ9VcG/yg5R96j43HYxtZIHXHsb/dHrNBzB4ujsAAUem46dohlM9ryVH3uggsoFPm8DHWB5w3RtZVn2IgV5vsWnVlddbr4W4LbGZHSKeJBDa2Vct9aKS4mNf3vzYsj2W1VmW4VDUHtT2BIe3yzlg+S7eTv5/I3CPPhEaFJb2YldA0hGRNW9/J9StEuvRnig5+oep7YqflrPKB2w59GgH4x4QfreEraKVt95TKrKfcyctK3nZ4YlcojEIRJwy8EGLuxcDBAzENvTAUBUsQUpaCuxq5eqEPFWi9E4omlN12ts1etkGgrNfYpvBWNuYbkbrDQYvVaHBj8Orm5uluRbUt22aUtbPi1yBJxxMWT+IofG63J7f7WeoNxDaWulgzc06OXia7j5nCTzN9BDNFtDf5OOVewRPwYkwjjzGWesCgCNKpSHgw+Q9mEtGrO4u7/SxRa5jhIyt9l86/vyebtVqNnEXdtc56zI7Ujl3DxRfnp0LQ6GhEx8zRmdfa+M/N+O7197PzG6TZ2Pl0q80zsfaxcvRp5Y9g5QCmHESCHn2OqRfHyDyWxDn9kGOMAxYEefyeVr75C/yRisCnCgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=3b582c1683deb210e7a2c1e6feaad3ce"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=ee7ffa068392b210e7a2c1e6feaad390"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=ee7ffa068392b210e7a2c1e6feaad390"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=ee7ffa068392b210e7a2c1e6feaad390"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=ee7ffa068392b210e7a2c1e6feaad390"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_ee7ffa068392b210e7a2c1e6feaad390</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 08:42:38</sys_created_on>
+        <sys_id>3113c7ca8392b210e7a2c1e6feaad325</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Restaurant Pro" source="x_647691_restaur_0">845ca67183523210e7a2c1e6feaad3bb</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Restaurant Pro">845ca67183523210e7a2c1e6feaad3bb</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 08:42:38</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_ee7ffa068392b210e7a2c1e6feaad390</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 08:42:37</sys_created_on>
+        <sys_id>3513c7ca8392b210e7a2c1e6feaad31f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Restaurant Pro" source="x_647691_restaur_0">845ca67183523210e7a2c1e6feaad3bb</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Restaurant Pro">845ca67183523210e7a2c1e6feaad3bb</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 08:42:37</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_ee7ffa068392b210e7a2c1e6feaad390</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 08:42:38</sys_created_on>
+        <sys_id>b113c7ca8392b210e7a2c1e6feaad32a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Restaurant Pro" source="x_647691_restaur_0">845ca67183523210e7a2c1e6feaad3bb</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Restaurant Pro">845ca67183523210e7a2c1e6feaad3bb</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 08:42:38</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_ee7ffa068392b210e7a2c1e6feaad390"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_ee7ffa068392b210e7a2c1e6feaad390"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=integrated,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>27800</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>9a41b6c2ff12101088e94ee9453bf1a4</copied_from>
+        <copied_from_name/>
+        <description/>
+        <flow_priority/>
+        <internal_name>restaurant_twilio_integration</internal_name>
+        <label_cache>[{"name":"Updated_1.table_name","label":"Trigger - Record Updated➛Reservations Table","reference":"x_647691_restaur_0_reservations","reference_display":"Reservations","type":"table_name","base_type":"table_name","usedInstances":{},"attributes":{"test_input_hidden":"true"}},{"name":"Updated_1.current.table_assigned.table_number","label":"Trigger - Record Updated➛Reservations Record➛Table Assigned➛Table Number","reference":"","reference_display":"Table Number","type":"string","base_type":"string","parent_table_name":"x_647691_restaur_0_restaurant_tables","column_name":"table_number","usedInstances":{"81767859-c3df-4668-a497-943c4fac1fb8":["conditions"]}},{"name":"Updated_1.current.table_assigned","label":"Trigger - Record Updated➛Reservations Record➛Table Assigned","reference":"x_647691_restaur_0_restaurant_tables","reference_display":"Restaurant tables","type":"reference","base_type":"reference","parent_table_name":"x_647691_restaur_0_reservations","column_name":"table_assigned","usedInstances":{}},{"name":"Updated_1.current.guest_phone_number","label":"Trigger - Record Updated➛Reservations Record➛Guest Phone Number","reference":"","reference_display":"Guest Phone Number","type":"phone_number_e164","base_type":"phone_number_e164","parent_table_name":"x_647691_restaur_0_reservations","column_name":"guest_phone_number","usedInstances":{"35f0fa88-b81d-4ae2-90b5-04cb27b245c2":["recipients"],"03b8d3da-000a-4c74-aa61-903da1b6b38a":["phone_number"]}},{"name":"Updated_1.current.guest_name","label":"Trigger - Record Updated➛Reservations Record➛Guest Name","reference":"","reference_display":"Guest Name","type":"string","base_type":"string","parent_table_name":"x_647691_restaur_0_reservations","column_name":"guest_name","usedInstances":{"35f0fa88-b81d-4ae2-90b5-04cb27b245c2":["message"],"03b8d3da-000a-4c74-aa61-903da1b6b38a":["message"]}},{"name":"81767859-c3df-4668-a497-943c4fac1fb8.Record.table_number","label":"1 - Look Up Record➛Restaurant tables Record➛Table Number","reference":"","reference_display":"Table Number","type":"string","base_type":"string","parent_table_name":"x_647691_restaur_0_restaurant_tables","column_name":"table_number","usedInstances":{"35f0fa88-b81d-4ae2-90b5-04cb27b245c2":["message"]}}]</label_cache>
+        <master>true</master>
+        <name>Send Table Ready SMS</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Send Table Ready SMS">ee7ffa068392b210e7a2c1e6feaad390</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 08:42:38</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>4e13c7ca8392b210e7a2c1e6feaad3b3</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Restaurant Pro">845ca67183523210e7a2c1e6feaad3bb</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 16:05:18</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=4e13c7ca8392b210e7a2c1e6feaad3b3"/>
+    <sys_variable_value action="delete_multiple" query="document_key=4e13c7ca8392b210e7a2c1e6feaad3b3"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=4e13c7ca8392b210e7a2c1e6feaad3b3"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=4e13c7ca8392b210e7a2c1e6feaad3b3^sys_idNOT IN4613c7ca8392b210e7a2c1e6feaad3b5"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>4e13c7ca8392b210e7a2c1e6feaad3b3</id>
+        <name>Send SMS</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 08:42:38</sys_created_on>
+        <sys_id>4613c7ca8392b210e7a2c1e6feaad3b5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 08:42:38</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=4613c7ca8392b210e7a2c1e6feaad3b5"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=4e13c7ca8392b210e7a2c1e6feaad3b3^sys_idNOT IN0213c7ca8392b210e7a2c1e6feaad3d5,0613c7ca8392b210e7a2c1e6feaad3e0,ce13c7ca8392b210e7a2c1e6feaad3b6"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="Send Table Ready SMS">4e13c7ca8392b210e7a2c1e6feaad3b3</model>
+        <model_id>4e13c7ca8392b210e7a2c1e6feaad3b3</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_4e13c7ca8392b210e7a2c1e6feaad3b3</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 08:42:39</sys_created_on>
+        <sys_id>0213c7ca8392b210e7a2c1e6feaad3d5</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Restaurant Pro">845ca67183523210e7a2c1e6feaad3bb</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 14:41:18</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=0213c7ca8392b210e7a2c1e6feaad3d5"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Send Table Ready SMS">4e13c7ca8392b210e7a2c1e6feaad3b3</model>
+        <model_id>4e13c7ca8392b210e7a2c1e6feaad3b3</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_4e13c7ca8392b210e7a2c1e6feaad3b3</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 08:42:39</sys_created_on>
+        <sys_id>0613c7ca8392b210e7a2c1e6feaad3e0</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Restaurant Pro">845ca67183523210e7a2c1e6feaad3bb</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 16:05:17</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=0613c7ca8392b210e7a2c1e6feaad3e0"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Send Table Ready SMS">4e13c7ca8392b210e7a2c1e6feaad3b3</model>
+        <model_id>4e13c7ca8392b210e7a2c1e6feaad3b3</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_4e13c7ca8392b210e7a2c1e6feaad3b3</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 08:42:39</sys_created_on>
+        <sys_id>ce13c7ca8392b210e7a2c1e6feaad3b6</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Restaurant Pro">845ca67183523210e7a2c1e6feaad3bb</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 16:05:17</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=ce13c7ca8392b210e7a2c1e6feaad3b6"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=4e13c7ca8392b210e7a2c1e6feaad3b3"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=4e13c7ca8392b210e7a2c1e6feaad3b3"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=4e13c7ca8392b210e7a2c1e6feaad3b3^sys_idNOT IN8a13c7ca8392b210e7a2c1e6feaad3f7"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Send Table Ready SMS">4e13c7ca8392b210e7a2c1e6feaad3b3</flow>
+        <generation_source/>
+        <name>Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 08:42:39</sys_created_on>
+        <sys_id>8a13c7ca8392b210e7a2c1e6feaad3f7</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 14:41:17</sys_updated_on>
+        <trigger_definition display_value="Updated">bb695e60c31322002841b63b12d3aea5</trigger_definition>
+        <trigger_inputs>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</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=4e13c7ca8392b210e7a2c1e6feaad3b3^sys_idNOT IN0668ec1683deb210e7a2c1e6feaad312,4213c7ca8392b210e7a2c1e6feaad3f3"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Twilio SMS">1f47689283deb210e7a2c1e6feaad384</action_type>
+        <action_type_parent display_value="Send Twilio SMS">6cf5d896831eb210e7a2c1e6feaad3d1</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>1f47689283deb210e7a2c1e6feaad384</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Send Table Ready SMS">4e13c7ca8392b210e7a2c1e6feaad3b3</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 16:05:17</sys_created_on>
+        <sys_id>0668ec1683deb210e7a2c1e6feaad312</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Restaurant Pro">845ca67183523210e7a2c1e6feaad3bb</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 16:05:17</sys_updated_on>
+        <ui_id>03b8d3da-000a-4c74-aa61-903da1b6b38a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTU/bQBD9K66vja34K95wq0CoSAWqUrggZI13x8lK6w+8ayCN8t87GzsJAoqIRC+I476dmX3zZp72eulK4R64SRGnEzYNWSQwD4MxphDyACcFAoiIgTtyKyiRIpt5XWFWdWWOLaF3oDoLL5eXjQCDIgt83rUtVsafdahN9jhhtaIUIXWjYHG1fyafSyUowD24vhm5DbREyRCNg+WTq7f2pCBHRaE/7UvO2aapl1s1i8ai2rSymg3nH0OBiw1Yt8ISCkYuPhisBBKTApTGkVtCRX3W7WKLtAjivFI7YC4rQ9VcG/yg5R96j43HYxtZIHXHsb/dHrNBzB4ujsAAUem46dohlM9ryVH3uggsoFPm8DHWB5w3RtZVn2IgV5vsWnVlddbr4W4LbGZHSKeJBDa2Vct9aKS4mNf3vzYsj2W1VmW4VDUHtT2BIe3yzlg+S7eTv5/I3CPPhEaFJb2YldA0hGRNW9/J9StEuvRnig5+oep7YqflrPKB2w59GgH4x4QfreEraKVt95TKrKfcyctK3nZ4YlcojEIRJwy8EGLuxcDBAzENvTAUBUsQUpaCuxq5eqEPFWi9E4omlN12ts1etkGgrNfYpvBWNuYbkbrDQYvVaHBj8Orm5uluRbUt22aUtbPi1yBJxxMWT+IofG63J7f7WeoNxDaWulgzc06OXia7j5nCTzN9BDNFtDf5OOVewRPwYkwjjzGWesCgCNKpSHgw+Q9mEtGrO4u7/SxRa5jhIyt9l86/vyebtVqNnEXdtc56zI7Ujl3DxRfnp0LQ6GhEx8zRmdfa+M/N+O7197PzG6TZ2Pl0q80zsfaxcvRp5Y9g5QCmHESCHn2OqRfHyDyWxDn9kGOMAxYEefyeVr75C/yRisCnCgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=0668ec1683deb210e7a2c1e6feaad312"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
+        <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Send Table Ready SMS">4e13c7ca8392b210e7a2c1e6feaad3b3</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 08:42:39</sys_created_on>
+        <sys_id>4213c7ca8392b210e7a2c1e6feaad3f3</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Restaurant Pro">845ca67183523210e7a2c1e6feaad3bb</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 08:42:39</sys_updated_on>
+        <ui_id>81767859-c3df-4668-a497-943c4fac1fb8</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VY227bOBD9FUHPjlfyTXbeFgkMFOg2QJP2pVsQlEjFxNKUSlK5Gf73HYqULNiKbaEKkKBv5nBInpk5Z0j5x8ZnxL/0ySJYpIvFdB4FwXgcBLPZOMFhHI9nSRzEeOIPfIHXFDw1jjmF4QPmhRk/odkkmi1CJKnSuJAoqH5hoVHprcCdMJVz/Pzdrfpau3i1S7JinEgq/MsfPwd+jiUcqKn0Lzd7U+ci5jimHFzvHOS9CPRzXg9ROWdtn5vLvC92IpPEQAkGPn3SVBAKGFLMFR34aywI1pl8ri2SYnIj+M6wYkLDjr5xflLsBc6dB8YvpRBVQu1cPUQuW9acXmONb7UsEl1I55qsMpZA1sp8EJriguurps063OSaZcIusWHb1Rkv1uKLTYdfb1AVByyFAhA0N4Ea5C6M9HaVPX6tUC6ZKHPiJnmWYF6PsNaSxYU2eDY+5XQNG6E1znMm7lEuswdWLgYs6+E9h8Ew5dkjHKrYvRjixAAfQl7xcAn269L8HUtmovgHtoHFAIhxYIhlGVJZIctUPqCEF6qcAIYpu5e/HfjqWV1xrNQuckg5+lUY3DYPLmJkk2aWJJLl+m/Y4oG64LaDSjTToxRc7CiXZIIwg0I1lOOIV6xjKv8tYAuy2XzLIWRKUDhMCglZ1kPrBaAhfkqGzUXb7aGw+tm0oxRP56GS4lUzEW3JcaI8sH1u28CJMuxNlJMg+EiyhMPfnyq768ym4ITYQnKUZGTHJ5VJjWwuG2o7lEpnnp8BoeL5jWGmFz+/hsrRPGWUk7a7Z2km9u6e0Z9597xLkgMggmz1mOBMlK0XgL4V+6dHqReHezwr6bXjfmnDKjnUAPZ05r10VsIZcCol3MLZ3p3F0wKx6vclZfZ7fWV0Ahj3JoDxqB8BbOow60S25Lx6O5pqVv4vxh/v+wMFGwvCbZvAOp0Zdj1ztD0U8LiTgptkszPXr3Cu50fmK4ocvGULWMFSdx6y+kWPjNxTvTu98iKZfsT8v7Z5xzhUFaoM7w0erOHRb6a48WBlKVpD5VgO70JJEyCHQlhSlGaFIMi9qHdEMpVMmVTaObd98IF+hJeBMD29ol7p7dXeHS/i03FUqfyUelUg7jTlQSBeGYhXB9It7C5Na9Lj47TvprXEjJfVgI+lvFFOKmUmX2lcJwp5hBFndrUzQYW9gvr9ttcmgdb2dwLrh/jy7r81JRTHkxGeReMwDIIwIFEwj6JwPovTGY4m6U6jCCmRQDeFnVOgCmyPKmpUdQ4O+49tqV0bzRmoKgpeZ8J8b48i7RlYUF+vgnUauGsocZZxisVeR7mDe+KvpcPv+Dp9d13lQ/wPVbC7/UxbU2uu3+rdULBvgv0q6CdDsTkNRvOQJBfzKIwuJimZXSwInl7gRTyNxoQmk7TPp8DP/wE93oEA8hUAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=4213c7ca8392b210e7a2c1e6feaad3f3"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=4e13c7ca8392b210e7a2c1e6feaad3b3"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=4e13c7ca8392b210e7a2c1e6feaad3b3"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=4e13c7ca8392b210e7a2c1e6feaad3b3"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=4e13c7ca8392b210e7a2c1e6feaad3b3"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_4e13c7ca8392b210e7a2c1e6feaad3b3</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 08:42:39</sys_created_on>
+        <sys_id>4613c7ca8392b210e7a2c1e6feaad3e7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Restaurant Pro" source="x_647691_restaur_0">845ca67183523210e7a2c1e6feaad3bb</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Restaurant Pro">845ca67183523210e7a2c1e6feaad3bb</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 08:42:39</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_4e13c7ca8392b210e7a2c1e6feaad3b3</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 08:42:39</sys_created_on>
+        <sys_id>c213c7ca8392b210e7a2c1e6feaad3d1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Restaurant Pro" source="x_647691_restaur_0">845ca67183523210e7a2c1e6feaad3bb</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Restaurant Pro">845ca67183523210e7a2c1e6feaad3bb</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 08:42:39</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_4e13c7ca8392b210e7a2c1e6feaad3b3</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 08:42:39</sys_created_on>
+        <sys_id>c613c7ca8392b210e7a2c1e6feaad3dc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Restaurant Pro" source="x_647691_restaur_0">845ca67183523210e7a2c1e6feaad3bb</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Restaurant Pro">845ca67183523210e7a2c1e6feaad3bb</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 08:42:39</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_4e13c7ca8392b210e7a2c1e6feaad3b3"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_4e13c7ca8392b210e7a2c1e6feaad3b3"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>ee7ffa068392b210e7a2c1e6feaad390</sys_id>
+        <latest_snapshot>4e13c7ca8392b210e7a2c1e6feaad3b3</latest_snapshot>
+        <compiler_build>glide-yokohama-12-18-2024__patch10-11-20-2025_12-04-2025_1911.zip</compiler_build>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=ee7ffa068392b210e7a2c1e6feaad390^sys_idNOT INd6130bca8392b210e7a2c1e6feaad31b"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"d6130bca8392b210e7a2c1e6feaad31b","name":"plan","plan_signature":null}}</plan>
+        <plan_id>ee7ffa068392b210e7a2c1e6feaad390</plan_id>
+        <snapshot>5741741a8312f210e7a2c1e6feaad3ce</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-09 08:42:40</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d6130bca8392b210e7a2c1e6feaad31b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-09 08:42:40</sys_updated_on>
+        <trigger display_value="">12130bca8392b210e7a2c1e6feaad318</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=ee7ffa068392b210e7a2c1e6feaad390"/>
+</record_update>
